@@ -1,0 +1,30 @@
+PASS: XML gốc hợp lệ
+PASS: 8 đầu sách
+PASS: Khóa chính trùng bị chặn
+PASS: Khóa ngoại không tồn tại bị chặn
+PASS: Số lượng âm bị chặn
+PASS: Chi tiết số lượng bằng 0 bị chặn
+PASS: Điện thoại không hợp lệ bị chặn
+PASS: Quyền sai bị chặn
+PASS: Ngày sai định dạng bị chặn
+PASS: Khóa ghép trùng bị chặn
+PASS: Mật khẩu mẫu NV001
+PASS: Mật khẩu mẫu NV002
+PASS: XSLT lọc S001
+PASS: XSLT tồn S001 = 11
+PASS: XSLT tồn S002 = 8
+PASS: XSLT 3 phiếu
+PASS: XSLT quá hạn tại 06/12/2026: PM002
+PASS: XML ngày trả hợp lệ
+PASS: XSLT sau trả PM003, tồn S001 = 12
+PASS: Báo cáo không lộ mật khẩu
+PASS: Mật khẩu độc giả DG001
+PASS: Mật khẩu độc giả DG002
+PASS: Tài khoản độc giả trùng bị chặn
+PASS: Tài khoản không có độc giả bị chặn
+PASS: Không xóa độc giả đang được tham chiếu
+PASS: Báo cáo không lộ hash độc giả
+PASS: DG001 chỉ có PM001
+PASS: DG002 chỉ có PM002
+PASS: XML cũ sau thêm nhóm trống hợp lệ
+Kết quả: 29/29 PASS. Không phải kiểm thử thực thi WinForms/SQL Server.

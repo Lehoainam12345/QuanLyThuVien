@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ThuVien>
+  <DSTL>
+    <TheLoai>
+      <MaTL>TL001</MaTL>
+      <TenTL>Công nghệ thông tin</TenTL>
+    </TheLoai>
+    <TheLoai>
+      <MaTL>TL002</MaTL>
+      <TenTL>Kinh tế</TenTL>
+    </TheLoai>
+    <TheLoai>
+      <MaTL>TL003</MaTL>
+      <TenTL>Văn học</TenTL>
+    </TheLoai>
+    <TheLoai>
+      <MaTL>TL004</MaTL>
+      <TenTL>Khoa học</TenTL>
+    </TheLoai>
+    <TheLoai>
+      <MaTL>TL005</MaTL>
+      <TenTL>Ngoại ngữ</TenTL>
+    </TheLoai>
+  </DSTL>
+  <DSSach>
+    <Sach>
+      <MaSach>S001</MaSach>
+      <TenSach>Giáo trình Công nghệ XML</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Giáo dục</NhaXB>
+      <NamXB>2024</NamXB>
+      <MaTL>TL001</MaTL>
+      <SoLuong>12</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S002</MaSach>
+      <TenSach>Cơ sở dữ liệu</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Đại học Quốc gia</NhaXB>
+      <NamXB>2023</NamXB>
+      <MaTL>TL001</MaTL>
+      <SoLuong>10</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S003</MaSach>
+      <TenSach>Lập trình hướng đối tượng</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Khoa học và Kỹ thuật</NhaXB>
+      <NamXB>2022</NamXB>
+      <MaTL>TL001</MaTL>
+      <SoLuong>15</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S004</MaSach>
+      <TenSach>Kinh tế học đại cương</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Lao động</NhaXB>
+      <NamXB>2021</NamXB>
+      <MaTL>TL002</MaTL>
+      <SoLuong>8</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S005</MaSach>
+      <TenSach>Dế mèn phiêu lưu ký</TenSach>
+      <TacGia>Tô Hoài</TacGia>
+      <NhaXB>NXB Kim Đồng</NhaXB>
+      <NamXB>2020</NamXB>
+      <MaTL>TL003</MaTL>
+      <SoLuong>6</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S006</MaSach>
+      <TenSach>Vật lý đại cương</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Giáo dục</NhaXB>
+      <NamXB>2022</NamXB>
+      <MaTL>TL004</MaTL>
+      <SoLuong>9</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S007</MaSach>
+      <TenSach>Tiếng Anh giao tiếp</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Tổng hợp</NhaXB>
+      <NamXB>2024</NamXB>
+      <MaTL>TL005</MaTL>
+      <SoLuong>14</SoLuong>
+    </Sach>
+    <Sach>
+      <MaSach>S008</MaSach>
+      <TenSach>Thiết kế Web</TenSach>
+      <TacGia>Nhóm tác giả</TacGia>
+      <NhaXB>NXB Thông tin và Truyền thông</NhaXB>
+      <NamXB>2023</NamXB>
+      <MaTL>TL001</MaTL>
+      <SoLuong>7</SoLuong>
+    </Sach>
+  </DSSach>
+  <DSDocGia>
+    <DocGia>
+      <MaDG>DG001</MaDG>
+      <HoTen>Trần Minh Anh</HoTen>
+      <Lop>24IT1</Lop>
+      <SDT>0900000001</SDT>
+    </DocGia>
+    <DocGia>
+      <MaDG>DG002</MaDG>
+      <HoTen>Lê Hoàng Nam</HoTen>
+      <Lop>24IT2</Lop>
+      <SDT>0900000002</SDT>
+    </DocGia>
+    <DocGia>
+      <MaDG>DG003</MaDG>
+      <HoTen>Phạm Thanh Hà</HoTen>
+      <Lop>25IT1</Lop>
+      <SDT>0900000003</SDT>
+    </DocGia>
+    <DocGia>
+      <MaDG>DG004</MaDG>
+      <HoTen>Võ Minh Khang</HoTen>
+      <Lop>25IT2</Lop>
+      <SDT>0900000004</SDT>
+    </DocGia>
+    <DocGia>
+      <MaDG>DG005</MaDG>
+      <HoTen>Nguyễn Thảo Vy</HoTen>
+      <Lop>24IT1</Lop>
+      <SDT>0900000005</SDT>
+    </DocGia>
+  </DSDocGia>
+  <DSNhanVien>
+    <NhanVien>
+      <MaNV>NV001</MaNV>
+      <HoTen>Quản trị thư viện</HoTen>
+      <SDT>0900000011</SDT>
+    </NhanVien>
+    <NhanVien>
+      <MaNV>NV002</MaNV>
+      <HoTen>Thủ thư minh họa</HoTen>
+      <SDT>0900000012</SDT>
+    </NhanVien>
+  </DSNhanVien>
+  <DSTaiKhoan>
+    <TaiKhoan>
+      <MaNV>NV001</MaNV>
+      <Salt>u7pbftOuySr9BHZPtYcygw==</Salt>
+      <MatKhauHash>9zWVJ1iTcebpkipxtiVBtsOVchpkOjFcEh3GJws59ag=</MatKhauHash>
+      <Quyen>Admin</Quyen>
+    </TaiKhoan>
+    <TaiKhoan>
+      <MaNV>NV002</MaNV>
+      <Salt>+/HaJKoqCq6LlhfKnqc3rg==</Salt>
+      <MatKhauHash>EamzWkpQkb9nkENdQ3ksGV6tutAVP2SpUHGAzwVUp8c=</MatKhauHash>
+      <Quyen>ThuThu</Quyen>
+    </TaiKhoan>
+  </DSTaiKhoan>
+  <DSTaiKhoanDocGia>
+    <TaiKhoanDocGia>
+      <MaDG>DG001</MaDG>
+      <Salt>dPtM6oenUNL6k2OcCtarYA==</Salt>
+      <MatKhauHash>wm26r7qH+AD0EvdBmmQF+wIlcuJuM6hdkZa+gYiogTQ=</MatKhauHash>
+    </TaiKhoanDocGia>
+    <TaiKhoanDocGia>
+      <MaDG>DG002</MaDG>
+      <Salt>CImxbi1wGazU9C1FRpFueA==</Salt>
+      <MatKhauHash>36n8sn2krGu5hQ3/Ybcc0fWVWRU+MpekIDfktTJWNyA=</MatKhauHash>
+    </TaiKhoanDocGia>
+  </DSTaiKhoanDocGia>
+  <DSPhieuMuon>
+    <PhieuMuon>
+      <MaPM>PM001</MaPM>
+      <MaDG>DG001</MaDG>
+      <MaNV>NV002</MaNV>
+      <NgayMuon>2026-11-01</NgayMuon>
+      <HanTra>2026-11-15</HanTra>
+      <NgayTra>2026-11-12</NgayTra>
+    </PhieuMuon>
+    <PhieuMuon>
+      <MaPM>PM002</MaPM>
+      <MaDG>DG002</MaDG>
+      <MaNV>NV002</MaNV>
+      <NgayMuon>2026-11-20</NgayMuon>
+      <HanTra>2026-12-04</HanTra>
+      <NgayTra/>
+    </PhieuMuon>
+    <PhieuMuon>
+      <MaPM>PM003</MaPM>
+      <MaDG>DG003</MaDG>
+      <MaNV>NV001</MaNV>
+      <NgayMuon>2026-12-01</NgayMuon>
+      <HanTra>2026-12-15</HanTra>
+      <NgayTra/>
+    </PhieuMuon>
+  </DSPhieuMuon>
+  <DSChiTiet>
+    <ChiTietPhieuMuon>
+      <MaPM>PM001</MaPM>
+      <MaSach>S001</MaSach>
+      <SoLuong>1</SoLuong>
+    </ChiTietPhieuMuon>
+    <ChiTietPhieuMuon>
+      <MaPM>PM001</MaPM>
+      <MaSach>S005</MaSach>
+      <SoLuong>1</SoLuong>
+    </ChiTietPhieuMuon>
+    <ChiTietPhieuMuon>
+      <MaPM>PM002</MaPM>
+      <MaSach>S002</MaSach>
+      <SoLuong>2</SoLuong>
+    </ChiTietPhieuMuon>
+    <ChiTietPhieuMuon>
+      <MaPM>PM003</MaPM>
+      <MaSach>S001</MaSach>
+      <SoLuong>1</SoLuong>
+    </ChiTietPhieuMuon>
+    <ChiTietPhieuMuon>
+      <MaPM>PM003</MaPM>
+      <MaSach>S007</MaSach>
+      <SoLuong>1</SoLuong>
+    </ChiTietPhieuMuon>
+  </DSChiTiet>
+</ThuVien>

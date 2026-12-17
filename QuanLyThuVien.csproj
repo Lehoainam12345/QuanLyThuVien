@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B4765ED0-F85E-4AAA-B763-549A6EB14E6D}</ProjectGuid>
+    <OutputType>WinExe</OutputType><RootNamespace>QuanLyThuVien</RootNamespace><AssemblyName>QuanLyThuVien</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion><LangVersion>7.3</LangVersion><FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols><DebugType>full</DebugType><Optimize>false</Optimize><OutputPath>bin\Debug\</OutputPath><DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType><Optimize>true</Optimize><OutputPath>bin\Release\</OutputPath><DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class\BaoCaoXml.cs" />
+    <Compile Include="Class\DanhMuc.cs" />
+    <Compile Include="Class\DatabaseXml.cs" />
+    <Compile Include="Class\FileXml.cs" />
+    <Compile Include="GUI\Ui.cs" />
+    <Compile Include="GUI\frmDangNhap.cs" />
+    <Compile Include="GUI\frmDocGia.cs" />
+    <Compile Include="GUI\frmDanhMuc.cs" />
+    <Compile Include="GUI\frmLapPhieu.cs" />
+    <Compile Include="GUI\frmMain.cs" />
+    <Compile Include="GUI\frmMuonTra.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Tests\SelfTest.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Data\ThuVien.xml"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="Data\ThuVien.xsd"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <Content Include="Data\ThuVien.xslt"><CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory></Content>
+    <None Include="App.config" />
+    <None Include="Database\QuanLyThuVien.sql" />
+    <None Include="README.md" />
+    <None Include="Tests\test_xml.py" />
+    <None Include="Tests\KetQuaKiemTra.txt" />
+    <None Include="BaoCaoMau\BaoCao-Sach.html" />
+    <None Include="BaoCaoMau\BaoCao-PhieuMuon.html" />
+    <None Include="BaoCaoMau\BaoCao-QuaHan.html" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,265 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:simpleType name="Ma">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z0-9]{1,12}"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Chuoi100">
+    <xs:restriction base="xs:token">
+      <xs:minLength value="1"/>
+      <xs:maxLength value="100"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Chuoi200">
+    <xs:restriction base="xs:token">
+      <xs:minLength value="1"/>
+      <xs:maxLength value="200"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DienThoai">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{10,11}"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Nam">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="1000"/>
+      <xs:maxInclusive value="2100"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SoLuong">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="100000"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SoLuongMuon">
+    <xs:restriction base="xs:int">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="100000"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Salt">
+    <xs:restriction base="xs:string">
+      <xs:length value="24"/>
+      <xs:pattern value="[A-Za-z0-9+/]{22}=="/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Hash">
+    <xs:restriction base="xs:string">
+      <xs:length value="44"/>
+      <xs:pattern value="[A-Za-z0-9+/]{43}="/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="Quyen">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Admin"/>
+      <xs:enumeration value="ThuThu"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="NgayTra">
+    <xs:union memberTypes="xs:date">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:length value="0"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:union>
+  </xs:simpleType>
+  <xs:element name="ThuVien">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="DSTL">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TheLoai" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaTL" type="Ma"/>
+                    <xs:element name="TenTL" type="Chuoi100"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSSach">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Sach" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaSach" type="Ma"/>
+                    <xs:element name="TenSach" type="Chuoi200"/>
+                    <xs:element name="TacGia" type="Chuoi100"/>
+                    <xs:element name="NhaXB" type="Chuoi100"/>
+                    <xs:element name="NamXB" type="Nam"/>
+                    <xs:element name="MaTL" type="Ma"/>
+                    <xs:element name="SoLuong" type="SoLuong"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSDocGia">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DocGia" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaDG" type="Ma"/>
+                    <xs:element name="HoTen" type="Chuoi100"/>
+                    <xs:element name="Lop" type="Chuoi100"/>
+                    <xs:element name="SDT" type="DienThoai"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSNhanVien">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NhanVien" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaNV" type="Ma"/>
+                    <xs:element name="HoTen" type="Chuoi100"/>
+                    <xs:element name="SDT" type="DienThoai"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSTaiKhoan">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TaiKhoan" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaNV" type="Ma"/>
+                    <xs:element name="Salt" type="Salt"/>
+                    <xs:element name="MatKhauHash" type="Hash"/>
+                    <xs:element name="Quyen" type="Quyen"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSTaiKhoanDocGia">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="TaiKhoanDocGia" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaDG" type="Ma"/>
+                    <xs:element name="Salt" type="Salt"/>
+                    <xs:element name="MatKhauHash" type="Hash"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSPhieuMuon">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PhieuMuon" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaPM" type="Ma"/>
+                    <xs:element name="MaDG" type="Ma"/>
+                    <xs:element name="MaNV" type="Ma"/>
+                    <xs:element name="NgayMuon" type="xs:date"/>
+                    <xs:element name="HanTra" type="xs:date"/>
+                    <xs:element name="NgayTra" type="NgayTra"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="DSChiTiet">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ChiTietPhieuMuon" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="MaPM" type="Ma"/>
+                    <xs:element name="MaSach" type="Ma"/>
+                    <xs:element name="SoLuong" type="SoLuongMuon"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <xs:key name="PK_TheLoai">
+      <xs:selector xpath="DSTL/TheLoai"/>
+      <xs:field xpath="MaTL"/>
+    </xs:key>
+    <xs:key name="PK_Sach">
+      <xs:selector xpath="DSSach/Sach"/>
+      <xs:field xpath="MaSach"/>
+    </xs:key>
+    <xs:key name="PK_DocGia">
+      <xs:selector xpath="DSDocGia/DocGia"/>
+      <xs:field xpath="MaDG"/>
+    </xs:key>
+    <xs:key name="PK_NhanVien">
+      <xs:selector xpath="DSNhanVien/NhanVien"/>
+      <xs:field xpath="MaNV"/>
+    </xs:key>
+    <xs:key name="PK_TaiKhoan">
+      <xs:selector xpath="DSTaiKhoan/TaiKhoan"/>
+      <xs:field xpath="MaNV"/>
+    </xs:key>
+    <xs:key name="PK_PhieuMuon">
+      <xs:selector xpath="DSPhieuMuon/PhieuMuon"/>
+      <xs:field xpath="MaPM"/>
+    </xs:key>
+    <xs:key name="PK_ChiTietPhieuMuon">
+      <xs:selector xpath="DSChiTiet/ChiTietPhieuMuon"/>
+      <xs:field xpath="MaPM"/>
+      <xs:field xpath="MaSach"/>
+    </xs:key>
+    <xs:key name="PK_TaiKhoanDocGia">
+      <xs:selector xpath="DSTaiKhoanDocGia/TaiKhoanDocGia"/>
+      <xs:field xpath="MaDG"/>
+    </xs:key>
+    <xs:keyref name="FK_Sach_MaTL" refer="PK_TheLoai">
+      <xs:selector xpath="DSSach/Sach"/>
+      <xs:field xpath="MaTL"/>
+    </xs:keyref>
+    <xs:keyref name="FK_TaiKhoan_MaNV" refer="PK_NhanVien">
+      <xs:selector xpath="DSTaiKhoan/TaiKhoan"/>
+      <xs:field xpath="MaNV"/>
+    </xs:keyref>
+    <xs:keyref name="FK_PhieuMuon_MaDG" refer="PK_DocGia">
+      <xs:selector xpath="DSPhieuMuon/PhieuMuon"/>
+      <xs:field xpath="MaDG"/>
+    </xs:keyref>
+    <xs:keyref name="FK_PhieuMuon_MaNV" refer="PK_NhanVien">
+      <xs:selector xpath="DSPhieuMuon/PhieuMuon"/>
+      <xs:field xpath="MaNV"/>
+    </xs:keyref>
+    <xs:keyref name="FK_ChiTietPhieuMuon_MaPM" refer="PK_PhieuMuon">
+      <xs:selector xpath="DSChiTiet/ChiTietPhieuMuon"/>
+      <xs:field xpath="MaPM"/>
+    </xs:keyref>
+    <xs:keyref name="FK_ChiTietPhieuMuon_MaSach" refer="PK_Sach">
+      <xs:selector xpath="DSChiTiet/ChiTietPhieuMuon"/>
+      <xs:field xpath="MaSach"/>
+    </xs:keyref>
+    <xs:keyref name="FK_TaiKhoanDocGia_MaDG" refer="PK_DocGia">
+      <xs:selector xpath="DSTaiKhoanDocGia/TaiKhoanDocGia"/>
+      <xs:field xpath="MaDG"/>
+    </xs:keyref>
+  </xs:element>
+</xs:schema>
